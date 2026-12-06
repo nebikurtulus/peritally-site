@@ -12,12 +12,6 @@
   --body:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;
   color-scheme:light;
 }
-@media (prefers-color-scheme:dark){:root{
-  --bg:#101416;--surface:#1A2023;--sunken:#171C1F;--ink:#F0EEE8;--sec:#A3ADB2;
-  --teal:#6FC7BF;--deep:#9CC9C5;--soft:#17403D;--mid:#2B6A66;--heat:#F0906F;--border:#364045;--control:#8A949A;
-  --leaf:#F0EEE8;--band:#12302E;--on-band:#F0EEE8;--on-band-sec:#B9CFCC;--stage:#17403D;
-  color-scheme:dark;
-}}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
