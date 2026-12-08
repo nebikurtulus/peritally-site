@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<title>Connecting…</title>
+<style>body{font-family:system-ui,-apple-system,sans-serif;display:grid;place-items:center;min-height:100vh;margin:0;color:#333}</style>
+</head>
+<body>
+<p id="m">Connecting your account…</p>
+<script>
+// Hands the sign-in result straight to the Spare Hour Labs Control Center.
+// Only these four values are passed on; nothing is stored or sent anywhere else.
+(function () {
+  var TARGET = 'https://script.google.com/a/macros/sparehourlabs.com/s/AKfycbydNOyVnK7VGF3N65wPrLSm6-CWtj5WJMwEUUjtY6LDZ2aj651PDWzyB8QN_SCKPVvE/exec';
+  var p = new URLSearchParams(location.search);
+  var out = new URLSearchParams();
+  ['state', 'code', 'error', 'error_description'].forEach(function (k) { if (p.get(k)) out.set(k, p.get(k)); });
+  if (!out.get('state')) { document.getElementById('m').textContent = 'Nothing to do here.'; return; }
+  location.replace(TARGET + '?' + out.toString());
+})();
+</script>
+</body>
+</html>
